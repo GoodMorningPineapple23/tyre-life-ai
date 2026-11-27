@@ -1,0 +1,25 @@
+# Secrets — never commit API keys
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Data is too large for git; keep only the folder placeholders
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Model weights go to Git LFS or Hugging Face later, not plain git
+models/*
+!models/.gitkeep
+
+# Node / Next.js (for later)
+node_modules/
+.next/
+
+# macOS
+.DS_Store
