@@ -1,6 +1,7 @@
 # Data download and exploration (session 1).
 # PyTorch, timm, FastAPI etc. get added when we reach those steps.
 roboflow
+kagglehub
 python-dotenv
 pillow
 matplotlib
