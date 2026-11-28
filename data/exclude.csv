@@ -1,0 +1,34 @@
+# Images left out of training. Paths are relative to data/raw/. Never delete raw files;
+# add a row here instead, so every exclusion has a reason and can be undone.
+path,reason
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (150).jpg,owner review: tiny and unusable
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (17).jpg,owner review: tiny and unusable
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (19).jpg,owner review: tiny and unusable
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (33).jpg,exact copy of Defective (32).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (813).jpg,exact copy of Defective (812).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (815).jpg,exact copy of Defective (814).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (817).jpg,exact copy of Defective (816).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (819).jpg,exact copy of Defective (818).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (821).jpg,exact copy of Defective (820).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (823).jpg,exact copy of Defective (822).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (825).jpg,exact copy of Defective (824).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (827).jpg,exact copy of Defective (826).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (829).jpg,exact copy of Defective (828).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (831).jpg,exact copy of Defective (830).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (833).jpg,exact copy of Defective (832).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (835).jpg,exact copy of Defective (834).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (837).jpg,exact copy of Defective (836).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (839).jpg,exact copy of Defective (838).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (841).jpg,exact copy of Defective (840).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (843).jpg,exact copy of Defective (842).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (845).jpg,exact copy of Defective (844).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (847).jpg,exact copy of Defective (846).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (849).jpg,exact copy of Defective (848).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (853).jpg,exact copy of Defective (852).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (855).jpg,exact copy of Defective (854).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (857).jpg,exact copy of Defective (856).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (859).jpg,exact copy of Defective (858).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (861).jpg,exact copy of Defective (860).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (863).jpg,exact copy of Defective (862).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (865).jpg,exact copy of Defective (864).jpg
+kaggle__warcoder__tyre-quality-classification/Digital images of defective and good condition tyres/defective/Defective (867).jpg,exact copy of Defective (866).jpg
