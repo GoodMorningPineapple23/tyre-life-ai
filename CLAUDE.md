@@ -60,6 +60,17 @@ Optional DOT date code input: tyres older than ~6 years should be replaced regar
 ```bash
 source .venv/bin/activate          # activate the Python environment
 pip install -r requirements.txt    # install dependencies
+python scripts/download_kaggle.py <owner>/<dataset>
 python scripts/download_roboflow.py --workspace <ws> --project <proj> --version <n>
+python scripts/find_duplicates.py data/raw/<dataset>   # QA report + review.html per dataset
+python scripts/make_splits.py      # writes data/splits.csv from QA reports + data/exclude.csv
 jupyter lab                        # open notebooks
 ```
+
+## Data pipeline
+- `data/raw/` is never edited by hand. Exclusions go in `data/exclude.csv` with a reason.
+- `data/splits.csv` (committed) is the single source of truth for which image is in which split.
+  Regenerate it after any change to the QA reports or `data/exclude.csv`.
+- Known shortcuts in the Kaggle tyre-quality set: image shape (tall→good), low resolution
+  (→defective), dirt (→defective). Resize + crop (never squash), use colour augmentation, and
+  check them in evaluation.

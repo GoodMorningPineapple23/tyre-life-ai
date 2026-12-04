@@ -18,7 +18,8 @@ Choosing the threshold (checked by eye on the Kaggle tyre-quality set):
    0-10 bits   the same photo, re-saved or resized
   30-43 bits   the same tyre shot twice from a slightly different position (still leakage!)
      44+ bits  different tyres
-  The default of 40 catches both kinds while staying clear of unrelated images. Re-check it by
+  The default of 43 catches both kinds; it was raised from 40 after the split check found two
+  same-tyre pairs at 41-43 bits landing in different splits. Re-check it by
   eye on every new dataset: a threshold is a judgement about the data, not a universal constant.
   Images within --threshold bits of each other are joined into one group (if A~B and B~C,
   then A, B and C are one group, even if A and C are further apart).
@@ -27,7 +28,7 @@ The groups matter twice: duplicates inflate accuracy if copies land in both trai
 and later the split step keeps each group together in one split (our stand-in for "same tyre").
 
 Usage:
-    python scripts/find_duplicates.py data/raw/<dataset> [--threshold 40] [--tiny 300]
+    python scripts/find_duplicates.py data/raw/<dataset> [--threshold 43] [--tiny 300]
 """
 
 import argparse
@@ -124,7 +125,7 @@ def make_thumb(src: Path, dst: Path) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("dataset_dir", type=Path)
-    parser.add_argument("--threshold", type=int, default=40, help=f"max differing bits (out of {N_BITS}) for near-duplicates (default 40)")
+    parser.add_argument("--threshold", type=int, default=43, help=f"max differing bits (out of {N_BITS}) for near-duplicates (default 43)")
     parser.add_argument("--tiny", type=int, default=300, help="flag images whose shorter side is below this (default 300)")
     args = parser.parse_args()
 
